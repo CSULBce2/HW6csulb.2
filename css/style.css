@@ -1,0 +1,16 @@
+:root { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+body { margin: 2rem; line-height: 1.55; color: #111; background: #fff; }
+h1, h2 { margin: 0 0 .6rem; }
+a { text-decoration: none; }
+.container { max-width: 940px; }
+.panel { border: 1px solid #e6e6e6; padding: 1rem; border-radius: .85rem; box-shadow: 0 1px 3px rgba(0,0,0,.06); margin: 1rem 0; }
+.button { display: inline-block; border: 1px solid #1f2937; padding: .5rem .75rem; border-radius: .5rem; }
+ul { padding-left: 1.25rem; }
+
+pre, code { background: #f7f7f7; padding: .25rem .5rem; border-radius: .35rem; }
+
+
+.suggest { padding: 2px 6px; }
+.suggest:hover { background-color: #e8f4ff; cursor: pointer; }
+#suggestions { position: absolute; border: 1px solid #111; left: 175px; background: #fff; max-width: 420px; }
+label { display: inline-block; min-width: 170px; }
